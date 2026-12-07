@@ -355,7 +355,7 @@ public class MainFrame extends JFrame {
 
     private void checkEnvironmentOnStartup() {
         logConsolePanel.appendLog(AppConfig.DEFAULT_SAVE_DIR.isBlank()
-                ? "Thư mục Music mặc định không khả dụng. Hãy chọn một thư mục lưu cục bộ."
+                ? "Thư mục lưu mặc định không khả dụng. Hãy chọn một thư mục trên ổ đĩa cục bộ."
                 : "Thư mục lưu cục bộ mặc định: " + AppConfig.DEFAULT_SAVE_DIR);
         if (!preferencesStore.getLastWarning().isBlank()) {
             logConsolePanel.appendLog(preferencesStore.getLastWarning());

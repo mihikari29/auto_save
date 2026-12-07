@@ -60,11 +60,11 @@ public class AppConfig {
         }
 
         try {
-            String homeMusic = Paths.get(System.getProperty("user.home"), "Music", "Auto_save")
+            String defaultDirectory = Paths.get(System.getProperty("user.home"), "YouTube", "Auto_save")
                     .toAbsolutePath().normalize().toString();
-            return LocalFiles.resolveSaveDirectory(homeMusic).toString();
+            return LocalFiles.resolveSaveDirectory(defaultDirectory).toString();
         } catch (IOException | InvalidPathException e) {
-            System.err.println("Không thể dùng thư mục Music mặc định: " + e.getMessage());
+            System.err.println("Không thể dùng thư mục lưu mặc định: " + e.getMessage());
             return "";
         }
     }

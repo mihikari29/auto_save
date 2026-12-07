@@ -20,7 +20,7 @@
    mvn exec:java
    ```
 
-5. Dán link YouTube, chọn MP3 hoặc MP4 và bấm **Bắt đầu tải**. Thư mục mặc định là `<USER_HOME>\Music\Auto_save`, với `<USER_HOME>` là thư mục hồ sơ Windows của bạn. Dùng nút **Chọn...** để chọn một thư mục khác trên ổ đĩa cục bộ.
+5. Dán link YouTube, chọn MP3 hoặc MP4 và bấm **Bắt đầu tải**. Thư mục mặc định là `<USER_HOME>\YouTube\Auto_save`, với `<USER_HOME>` là thư mục hồ sơ Windows của bạn. Dùng nút **Chọn...** để chọn một thư mục khác trên ổ đĩa cục bộ.
 
 ---
 
@@ -38,7 +38,7 @@
   * Tự động bỏ qua các video đã bị ẩn hoặc xóa trong playlist mà không làm gián đoạn quá trình tải.
   * Chọn bitrate MP3 128, 192 hoặc 320 kbps và tùy chọn nhúng ảnh thumbnail YouTube làm ảnh bìa.
 * **Lưu trữ cục bộ (Local-first):**
-  * Thư mục mặc định `<USER_HOME>\Music\Auto_save` được tính từ hồ sơ người dùng. Ứng dụng kiểm tra cả đích thực của đường dẫn để tránh OneDrive.
+  * Thư mục mặc định `<USER_HOME>\YouTube\Auto_save` được tính từ hồ sơ người dùng. Ứng dụng kiểm tra cả đích thực của đường dẫn để tránh OneDrive.
   * Tự động tạo thư mục con theo tên playlist và đánh số thứ tự `001 - Tên bài hát.mp3` để giữ nguyên thứ tự phát. ID playlist giúp phân biệt những playlist trùng tên.
 * **Ghép tất cả file MP3 thành 1 file duy nhất:**
   * Sử dụng `FFmpeg` ghép nối và chuẩn hóa tần số lấy mẫu (`44100Hz` Stereo) thành file `<Ten_Playlist>_FULL_PLAYLIST.mp3`.
@@ -79,10 +79,10 @@ auto_save\
 
 ## Tùy chỉnh cấu hình
 
-Bạn có thể thay đổi các thông số trong `src/main/resources/application.properties`. Để trống `app.default.save.dir` để dùng thư mục Music mặc định, hoặc điền đường dẫn cục bộ như `D:/Media/Auto_save`. Nếu thư mục Music trỏ vào OneDrive, hãy chọn một thư mục cục bộ trong ứng dụng.
+Bạn có thể thay đổi các thông số trong `src/main/resources/application.properties`. Để trống `app.default.save.dir` để dùng `<USER_HOME>\YouTube\Auto_save`, hoặc điền đường dẫn cục bộ như `D:/Media/Auto_save`. Nếu đường dẫn mặc định trỏ vào OneDrive, hãy chọn một thư mục cục bộ trong ứng dụng.
 
 ```properties
-# Để trống để dùng <USER_HOME>\Music\Auto_save trên ổ đĩa cục bộ.
+# Để trống để dùng <USER_HOME>\YouTube\Auto_save trên ổ đĩa cục bộ.
 app.default.save.dir=
 
 # Đường dẫn tới yt-dlp và ffmpeg
