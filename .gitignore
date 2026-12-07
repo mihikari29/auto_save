@@ -1,0 +1,22 @@
+# Maven
+/target/
+
+# IDEs and generated workspace files
+.idea/
+.vscode/
+.settings/
+*.iml
+.classpath
+.project
+/.github/modernize/
+
+# Local download history and playlist identity
+.autosave-downloads.properties
+.autosave-downloads-*.tmp
+.autosave-playlist-id
+
+# Local CLI binaries
+/tools/*.exe
+
+# AI generated files
+AGENTS.md
